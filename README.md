@@ -2,7 +2,7 @@
 
 This directory contains a collection of projects that I implemented as part of the **Artificial Intelligence** course at the university.
 
-The projects demonstrate key concepts and techniques taught throughout the course, including (but not limited to) problem solving, search algorithms, knowledge representation, machine learning fundamentals, and logical reasoning — depending on the specific curriculum.
+The projects demonstrate key concepts and techniques taught throughout the course, including **search algorithms (BFS, DFS)**, **CSP (Sudoku, constraint satisfaction)**, **Markov Decision Processes**, **heuristic search (Eight Puzzle)**, and **AI game development (PacMan)** — implemented as part of the university curriculum.
 
 All implementations are done by me, based on the official course materials and academic guidelines. These projects were developed for educational purposes to fulfill the requirements of the AI course.
 
